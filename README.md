@@ -2,23 +2,35 @@
 [![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/ponorogo/deny-everything-cloud/rank.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 [![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/ponorogo/deny-everything-cloud/reward.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 
-# The Upgrade: Five-Star Cloud
+# I Did Nothing. Five Stars, Would Destroy Again
 
-An editorial cartoon drawn entirely in code. The sofa cushion has not
-been destroyed — it has been *upgraded*. A golden retriever sits like a
-king on a mountain of exploded cushion fluff, smugly pressing one paw
-into his new cloud to test the comfort, while a little rating sign
-planted in the stuffing delivers the verdict: **★★★★★ comfort**.
+The sofa did not survive. The denial did.
 
-The evidence says otherwise, of course: the torn cushion draped over
-the cloud with its seam stitches snapped, a coil spring escaping, fluff
-drifting across the arms, the rug and the air, fluffy paw prints
-leading away from the scene — and one tuft of stuffing still stuck to
-his nose, which he is pointedly ignoring. Half-lidded side-eye, lopsided
-smile, tail wagging. Nothing happened here. Five stars.
+A golden retriever sits chest-deep in the exploded stuffing of a teal
+sofa — springs sprung, legs snapped, fabric in ribbons, paw prints
+pressed into the fluff like signatures — wearing the half-lidded calm
+of a dog who has rehearsed this. A tuft of stuffing clings to his
+nose. His entire defence fits in one speech bubble: **"I DID
+NOTHING."**
 
-Pure Pillow, deterministic, no external assets. The cartoon is drawn
-at 2× and downscaled to 1024×1024 for clean edges.
+And yet, planted in the wreckage beside him, a little hand-lettered
+sign files the only honest review of the afternoon: **★★★★★ — would
+destroy again.**
+
+## The evidence, itemised
+
+- One (1) sofa, teal, formerly furniture, now weather.
+- Stuffing: everywhere. On the floor, in the air, on the suspect's nose.
+- Four paw prints pressed into the fluff, each one a confession the
+  mouth refuses to make.
+- Springs, snapped legs and torn upholstery arranged like shrapnel
+  around a dog sitting exactly where the cushion used to be.
+- One review, five stars, zero remorse.
+
+The joke is the gap between the two texts: the bubble denies, the
+sign reviews. Everything else — the side-eye, the smug little smile,
+the proud upright sit in the middle of the blast radius — is just the
+dog enjoying both.
 
 ## Run
 
@@ -26,8 +38,8 @@ at 2× and downscaled to 1024×1024 for clean edges.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
 ```
 
-This writes `out/entry.png` (1024×1024). Without `MAKEFUN_OUTPUT_DIR`,
-the program writes to `/output/entry.png`.
+This writes `out/entry.png` (1024×1024 JPEG). Without
+`MAKEFUN_OUTPUT_DIR`, the program writes to `/output/entry.png`.
 
 ## License
 
